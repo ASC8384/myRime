@@ -16,7 +16,7 @@
 #
 ---
 name: luna_pinyin.sogoupopular
-version: "2026.12.14"
+version: "2026.12.15"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -1404,6 +1404,7 @@ use_preset_vocabulary: true
 万人说新疆	wan ren shuo xin jiang
 万人集会	wan ren ji hui
 万亿地方附加税	wan yi di fang fu jia shui
+万亿消费税	wan yi xiao fei shui
 万亿级外贸贷款	wan yi ji wai mao dai kuan
 万亿级算力产业链	wan yi ji suan li chan ye lian
 万亿级逆回购操作	wan yi ji ni hui gou cao zuo
@@ -7184,6 +7185,7 @@ use_preset_vocabulary: true
 中国小将张子宇	zhong guo xiao jiang zhang zi yu
 中国小将陈熠	zhong guo xiao jiang chen yi
 中国小朋友	zhong guo xiao peng you
+中国小汽车消费税	zhong guo xiao qi che xiao fei shui
 中国小炒肉大王	zhong guo xiao chao rou da wang
 中国少年先锋队	zhong guo shao nian xian feng dui
 中国少年宇宙	zhong guo shao nian yu zhou
@@ -7551,6 +7553,8 @@ use_preset_vocabulary: true
 中国海警船	zhong guo hai jing chuan
 中国海警船编队	zhong guo hai jing chuan bian dui
 中国消协	zhong guo xiao xie
+中国消费税	zhong guo xiao fei shui
+中国消费税制度	zhong guo xiao fei shui zhi du
 中国消费者报	zhong guo xiao fei zhe bao
 中国消防	zhong guo xiao fang
 中国消防产品	zhong guo xiao fang chan pin
@@ -11436,6 +11440,7 @@ use_preset_vocabulary: true
 乘松聪子	cheng song cong zi
 乘法交换律	cheng fa jiao huan lv
 乘用车智驾模型	cheng yong che zhi jia mo xing
+乘用车消费税	cheng yong che xiao fei shui
 乘组	cheng zu
 乘联分会	cheng lian fen hui
 乘船而去	cheng chuan er qu
@@ -12293,6 +12298,7 @@ use_preset_vocabulary: true
 二十四道拐	er shi si dao guai
 二十四道拐景区	er shi si dao guai jing qu
 二十国集团	er shi guo ji tuan
+二十国集团领导人峰会	er shi guo ji tuan ling dao ren feng hui
 二十届	er shi jie
 二十届五中全会	er shi jie wu zhong quan hui
 二十届四中全会	er shi jie si zhong quan hui
@@ -13415,6 +13421,7 @@ use_preset_vocabulary: true
 五周年	wu zhou nian
 五周年快乐	wu zhou nian kuai le
 五命	wu ming
+五品目消费税	wu pin mu xiao fei shui
 五哈	wu ha
 五哈不舒服学	wu ha bu shu fu xue
 五哈主题曲	wu ha zhu ti qu
@@ -17544,13 +17551,17 @@ use_preset_vocabulary: true
 会宁县	hui ning xian
 会宁地震	hui ning di zhen
 会宁地震公益项目	hui ning di zhen gong yi xiang mu
+会宁地震安置点	hui ning di zhen an zhi dian
 会宁地震工作组	hui ning di zhen gong zuo zu
 会宁地震灾区	hui ning di zhen zai qu
 会宁地震震中	hui ning di zhen zhen zhong
 会宁地震震区	hui ning di zhen zhen qu
+会宁安置点	hui ning an zhi dian
 会宁柳家岔村	hui ning liu jia cha cun
 会宁柳岔村	hui ning liu cha cun
+会宁浅源地震	hui ning qian yuan di zhen
 会宁灾区	hui ning zai qu
+会宁老君坡镇	hui ning lao jun po zhen
 会宁警方	hui ning jing fang
 会宁震中	hui ning zhen zhong
 会宁震区	hui ning zhen qu
@@ -19533,6 +19544,7 @@ use_preset_vocabulary: true
 侦察兵	zhen cha bing
 侦察英雄	zhen cha ying xiong
 侦战	zhen zhan
+侦探	zhen tan
 侦探小说	zhen tan xiao shuo
 侧刀	ce dao
 侧柏叶	ce bai ye
@@ -23184,6 +23196,7 @@ use_preset_vocabulary: true
 八号院儿	ba hao yuan er
 八合里牛肉店	ba he li niu rou dian
 八合里牛肉火锅	ba he li niu rou huo guo
+八喜	ba xi
 八国联军	ba guo lian jun
 八坂之勾玉	ba ban zhi gou yu
 八大中央金融企业	ba da zhong yang jin rong qi ye
@@ -25507,6 +25520,7 @@ use_preset_vocabulary: true
 冰冷心事	bing leng xin shi
 冰冷重遇	bing leng chong yu
 冰冻地球	bing dong di qiu
+冰冻暴雪双预警	bing dong bao xue shuang yu jing
 冰冻蛋挞	bing dong dan ta
 冰冻黄色预警	bing dong huang se yu jing
 冰凌花	bing ling hua
@@ -30629,6 +30643,7 @@ use_preset_vocabulary: true
 北京电控科技创新大会	bei jing dian kong ke ji chuang xin da hui
 北京电视艺术中心	bei jing dian shi yi shu zhong xin
 北京男篮	bei jing nan lan
+北京百曜科技	bei jing bai yao ke ji
 北京的漫画云	bei jing de man hua yun
 北京的秋天	bei jing de qiu tian
 北京的雨	bei jing de yu
@@ -31050,6 +31065,7 @@ use_preset_vocabulary: true
 北海新绎游船有限公司	bei hai xin yi you chuan you xian gong si
 北海木野酒店	bei hai mu ye jiu dian
 北海机娘	bei hai ji niang
+北海油气资产	bei hai you qi zi chan
 北海舰队	bei hai jian dui
 北海船厂	bei hai chuan chang
 北海街道	bei hai jie dao
@@ -41619,6 +41635,7 @@ use_preset_vocabulary: true
 哈尔滨国际时装周	ha er bin guo ji shi zhuang zhou
 哈尔滨国际雪雕比赛	ha er bin guo ji xue diao bi sai
 哈尔滨地铁一号线	ha er bin di tie yi hao xian
+哈尔滨城管	ha er bin cheng guan
 哈尔滨大滑梯	ha er bin da hua ti
 哈尔滨大雪人	ha er bin da xue ren
 哈尔滨太阳岛	ha er bin tai yang dao
@@ -41646,6 +41663,7 @@ use_preset_vocabulary: true
 哈尔滨理工大学	ha er bin li gong da xue
 哈尔滨电气股份	ha er bin dian qi gu fen
 哈尔滨穿单裤	ha er bin chuan dan ku
+哈尔滨网红大雪人	ha er bin wang hong da xue ren
 哈尔滨至伊春线	ha er bin zhi yi chun xian
 哈尔滨至伊春高铁	ha er bin zhi yi chun gao tie
 哈尔滨至绥化南	ha er bin zhi sui hua nan
@@ -46100,6 +46118,7 @@ use_preset_vocabulary: true
 地方化	di fang hua
 地方广电媒体	di fang guang dian mei ti
 地方政府隐性债务	di fang zheng fu yin xing zhai wu
+地方消费税	di fang xiao fei shui
 地方附加税法	di fang fu jia shui fa
 地星三号	di xing san hao
 地月信息通道	di yue xin xi tong dao
@@ -56153,6 +56172,7 @@ use_preset_vocabulary: true
 宁夏电投热力	ning xia dian tou re li
 宁夏疾病预防控制中心	ning xia ji bing yu fang kong zhi zhong xin
 宁夏纪委监委	ning xia ji wei jian wei
+宁夏西吉县	ning xia xi ji xian
 宁夏西吉县人民法院	ning xia xi ji xian ren min fa yuan
 宁夏西吉震湖乡	ning xia xi ji zhen hu xiang
 宁夏贺兰山	ning xia he lan shan
@@ -60321,6 +60341,11 @@ use_preset_vocabulary: true
 小汤	xiao tang
 小汤圆	xiao tang yuan
 小汤山医院	xiao tang shan yi yuan
+小汽车消费税	xiao qi che xiao fei shui
+小汽车消费税改革	xiao qi che xiao fei shui gai ge
+小汽车消费税政策	xiao qi che xiao fei shui zheng ce
+小汽车消费税新政	xiao qi che xiao fei shui xin zheng
+小汽车游艇税	xiao qi che you ting shui
 小沁陪我	xiao qin pei wo
 小沃什	xiao wo shi
 小沈	xiao shen
@@ -64265,6 +64290,7 @@ use_preset_vocabulary: true
 巴西卡奥集团	ba xi ka ao ji tuan
 巴西参议院	ba xi can yi yuan
 巴西友谊赛	ba xi you yi sai
+巴西名将雨果	ba xi ming jiang yu guo
 巴西回应	ba xi hui ying
 巴西国会	ba xi guo hui
 巴西国家队	ba xi guo jia dui
@@ -64918,6 +64944,7 @@ use_preset_vocabulary: true
 希西尔	xi xi er
 希诺宁	xi nuo ning
 希迪智驾	xi di zhi jia
+希迪智驾科技	xi di zhi jia ke ji
 希里	xi li
 希金斯	xi jin si
 希金斯号	xi jin si hao
@@ -65019,6 +65046,7 @@ use_preset_vocabulary: true
 帕西尼感知科技	pa xi ni gan zhi ke ji
 帕西菲科	pa xi fei ke
 帕迪	pa di
+帕里斯	pa li si
 帕里斯声明	pa li si sheng ming
 帕金斯	pa jin si
 帕金森	pa jin sen
@@ -65444,6 +65472,7 @@ use_preset_vocabulary: true
 平头哥	ping tou ge
 平头哥公司	ping tou ge gong si
 平头哥计划	ping tou ge ji hua
+平头川镇	ping tou chuan zhen
 平安	ping an
 平安中国	ping an zhong guo
 平安中国建设	ping an zhong guo jian she
@@ -67354,6 +67383,7 @@ use_preset_vocabulary: true
 应寅锋	ying yin feng
 应对台风巴威	ying dui tai feng ba wei
 应届岗	ying jie gang
+应急帐篷	ying ji zhang peng
 应急搜救力量	ying ji sou jiu li liang
 应急救援勘测队	ying ji jiu yuan kan ce dui
 应急救援包机	ying ji jiu yuan bao ji
@@ -76931,6 +76961,7 @@ use_preset_vocabulary: true
 打工人打卡	da gong ren da ka
 打工人狂想曲	da gong ren kuang xiang qu
 打工人的	da gong ren de
+打工鸭	da gong ya
 打平	da ping
 打开生活的正确方式	da kai sheng huo de zheng que fang shi
 打得一拳开	da de yi quan kai
@@ -80072,6 +80103,7 @@ use_preset_vocabulary: true
 摩托车国际标准	mo tuo che guo ji biao zhun
 摩托车排位赛	mo tuo che pai wei sai
 摩托车板块	mo tuo che ban kuai
+摩托车消费税改革	mo tuo che xiao fei shui gai ge
 摩托车车联网	mo tuo che che lian wang
 摩拉克斯	mo la ke si
 摩拉游戏	mo la you xi
@@ -80417,6 +80449,7 @@ use_preset_vocabulary: true
 改革党	gai ge dang
 改革座谈会	gai ge zuo tan hui
 改革开放	gai ge kai fang
+改革税制	gai ge shui zhi
 改革近镜头	gai ge jin jing tou
 攻不进去	gong bu jin qu
 攻丝	gong si
@@ -80920,6 +80953,7 @@ use_preset_vocabulary: true
 教科	jiao ke
 教练	jiao lian
 教练卡尔塔尔	jiao lian ka er ta er
+教练卢卡斯	jiao lian lu ka si
 教练孙悦上线	jiao lian sun yue shang xian
 教练我要打篮球	jiao lian wo yao da lan qiu
 教练机	jiao lian ji
@@ -81990,6 +82024,7 @@ use_preset_vocabulary: true
 斯诺克深圳公开赛	si nuo ke shen zhen gong kai sai
 斯诺克深圳赛	si nuo ke shen zhen sai
 斯诺克苏格兰公开赛	si nuo ke su ge lan gong kai sai
+斯诺克苏格兰赛	si nuo ke su ge lan sai
 斯诺克英公开赛	si nuo ke ying gong kai sai
 斯诺克英公赛	si nuo ke ying gong sai
 斯诺克英公赛四强	si nuo ke ying gong sai si qiang
@@ -83157,6 +83192,7 @@ use_preset_vocabulary: true
 新款麒麟芯片	xin kuan qi lin xin pian
 新歌	xin ge
 新歌世界如此上线	xin ge shi jie ru ci shang xian
+新歌尘埃	xin ge chen ai
 新歌我们不散	xin ge wo men bu san
 新歌抓住我	xin ge zhua zhu wo
 新歌榜	xin ge bang
@@ -83214,6 +83250,8 @@ use_preset_vocabulary: true
 新海湾限制区	xin hai wan xian zhi qu
 新海航海航技术	xin hai hang hai hang ji shu
 新消息	xin xiao xi
+新消费税方案	xin xiao fei shui fang an
+新消费税规则	xin xiao fei shui gui ze
 新液化天然气	xin ye hua tian ran qi
 新深渊	xin shen yuan
 新混池	xin hun chi
@@ -83305,7 +83343,12 @@ use_preset_vocabulary: true
 新版武林外史	xin ban wu lin wai shi
 新版氢能国标	xin ban qing neng guo biao
 新版汽车外廓尺寸	xin ban qi che wai kuo chi cun
+新版汽车消费税	xin ban qi che xiao fei shui
 新版流感疫苗指南	xin ban liu gan yi miao zhi nan
+新版消费税	xin ban xiao fei shui
+新版消费税制度	xin ban xiao fei shui zhi du
+新版消费税政策	xin ban xiao fei shui zheng ce
+新版消费税法	xin ban xiao fei shui fa
 新版火星地质图	xin ban huo xing di zhi tu
 新版燃料电池汽车	xin ban ran liao dian chi qi che
 新版牙膏分类目录	xin ban ya gao fen lei mu lu
@@ -83851,9 +83894,11 @@ use_preset_vocabulary: true
 新超人	xin chao ren
 新超越	xin chao yue
 新车	xin che
+新车及首饰消费税	xin che ji shou shi xiao fei shui
 新车合格证	xin che he ge zheng
 新车次	xin che ci
 新车次编码体系	xin che ci bian ma ti xi
+新车消费税	xin che xiao fei shui
 新转盘	xin zhuan pan
 新软件	xin ruan jian
 新轴承项目	xin zhou cheng xiang mu
@@ -84201,6 +84246,9 @@ use_preset_vocabulary: true
 方言版缘为冰	fang yan ban yuan wei bing
 方言版诗经	fang yan ban shi jing
 方言蛐蛐	fang yan qu qu
+方言语音转字功能	fang yan yu yin zhuan zi gong neng
+方言转文字	fang yan zhuan wen zi
+方言转文字功能	fang yan zhuan wen zi gong neng
 方诺	fang nuo
 方逸伦	fang yi lun
 方针	fang zhen
@@ -86013,6 +86061,7 @@ use_preset_vocabulary: true
 时装周	shi zhuang zhou
 时装男士	shi zhuang nan shi
 时装男士声明	shi zhuang nan shi sheng ming
+时装秀	shi zhuang xiu
 时装节	shi zhuang jie
 时计宝	shi ji bao
 时速	shi su
@@ -88605,6 +88654,7 @@ use_preset_vocabulary: true
 暴雨黄色预警信号	bao yu huang se yu jing xin hao
 暴雪	bao xue
 暴雪之界	bao xue zhi jie
+暴雪了	bao xue le
 暴雪又来了	bao xue you lai le
 暴雪嘉年华	bao xue jia nian hua
 暴雪寒潮蓝预警	bao xue han chao lan yu jing
@@ -99644,6 +99694,7 @@ use_preset_vocabulary: true
 武装太空监控系统	wu zhuang tai kong jian kong xi tong
 武装救援	wu zhuang jiu yuan
 武装部	wu zhuang bu
+武警会宁中队	wu jing hui ning zhong dui
 武警南京支队	wu jing nan jing zhi dui
 武警官兵	wu jing guan bing
 武警战士	wu jing zhan shi
@@ -102647,6 +102698,7 @@ use_preset_vocabulary: true
 汶颂	wen song
 汽修二班	qi xiu er ban
 汽场全开	qi chang quan kai
+汽摩消费税	qi mo xiao fei shui
 汽柴油标准品	qi chai you biao zhun pin
 汽水音乐	qi shui yin yue
 汽水音乐节	qi shui yin yue jie
@@ -102687,6 +102739,10 @@ use_preset_vocabulary: true
 汽车智驾服务	qi che zhi jia fu wu
 汽车智驾行业	qi che zhi jia hang ye
 汽车机械基础	qi che ji xie ji chu
+汽车消费税	qi che xiao fei shui
+汽车消费税政策	qi che xiao fei shui zheng ce
+汽车消费税新政	qi che xiao fei shui xin zheng
+汽车珠宝消费税	qi che zhu bao xiao fei shui
 汽车电子安全	qi che dian zi an quan
 汽车综合服务板块	qi che zong he fu wu ban kuai
 汽车账期管理	qi che zhang qi guan li
@@ -104695,6 +104751,8 @@ use_preset_vocabulary: true
 法拉利轿车	fa la li jiao che
 法拉电子	fa la dian zi
 法拉第未来	fa la di wei lai
+法拉第未来公司	fa la di wei lai gong si
+法拉第汽车	fa la di qi che
 法拉米	fa la mi
 法拉赫	fa la he
 法拍房	fa pai fang
@@ -106583,6 +106641,7 @@ use_preset_vocabulary: true
 浙江足球	zhe jiang zu qiu
 浙江跨年	zhe jiang kua nian
 浙江跨年晚会	zhe jiang kua nian wan hui
+浙江跨年演唱会	zhe jiang kua nian yan chang hui
 浙江跨晚	zhe jiang kua wan
 浙江酒店	zhe jiang jiu dian
 浙江量子计算机	zhe jiang liang zi ji suan ji
@@ -107876,6 +107935,13 @@ use_preset_vocabulary: true
 消费智慧	xiao fei zhi hui
 消费期限	xiao fei qi xian
 消费电子	xiao fei dian zi
+消费税减税法案	xiao fei shui jian shui fa an
+消费税后移改革	xiao fei shui hou yi gai ge
+消费税后移政策	xiao fei shui hou yi zheng ce
+消费税后移新规	xiao fei shui hou yi xin gui
+消费税品	xiao fei shui pin
+消费税改革试点	xiao fei shui gai ge shi dian
+消费税零售环节	xiao fei shui ling shou huan jie
 消费级	xiao fei ji
 消费组队	xiao fei zu dui
 消费者保护机制	xiao fei zhe bao hu ji zhi
@@ -109886,6 +109952,8 @@ use_preset_vocabulary: true
 游科	you ke
 游船	you chuan
 游艇	you ting
+游艇分级计税	you ting fen ji ji shui
+游艇消费税新政	you ting xiao fei shui xin zheng
 游蛇衔影	you she xian ying
 游行	you xing
 游记	you ji
@@ -113839,6 +113907,7 @@ use_preset_vocabulary: true
 爱德华兹吸粉	ai de hua zi xi fen
 爱德怀兹	ai de huai zi
 爱心	ai xin
+爱心卡	ai xin ka
 爱心发型	ai xin fa xing
 爱心小屋	ai xin xiao wu
 爱心果	ai xin guo
@@ -114003,6 +114072,7 @@ use_preset_vocabulary: true
 爱藏	ai cang
 爱蛋蛋	ai dan dan
 爱让人像小孩	ai rang ren xiang xiao hai
+爱诗科技	ai shi ke ji
 爱诺	ai nuo
 爱读书的女人	ai du shu de nv ren
 爱谍报会发财	ai die bao hui fa cai
@@ -118145,8 +118215,10 @@ use_preset_vocabulary: true
 珠圆玉润也倾城	zhu yuan yu run ye qing cheng
 珠宝世家宝格丽	zhu bao shi jia bao ge li
 珠宝店	zhu bao dian
+珠宝消费税	zhu bao xiao fei shui
 珠宝消除	zhu bao xiao chu
 珠宝见证时光	zhu bao jian zheng shi guang
+珠宝首饰税	zhu bao shou shi shui
 珠实地产	zhu shi di chan
 珠山数字经济产业园	zhu shan shu zi jing ji chan ye yuan
 珠峰	zhu feng
@@ -119094,9 +119166,11 @@ use_preset_vocabulary: true
 甘肃人	gan su ren
 甘肃会宁	gan su hui ning
 甘肃会宁县人武部	gan su hui ning xian ren wu bu
+甘肃会宁地区	gan su hui ning di qu
 甘肃会宁地震	gan su hui ning di zhen
 甘肃会宁地震区	gan su hui ning di zhen qu
 甘肃会宁地震救援	gan su hui ning di zhen jiu yuan
+甘肃会宁地震灾区	gan su hui ning di zhen zai qu
 甘肃会宁老君坡	gan su hui ning lao jun po
 甘肃会宁老君坡镇	gan su hui ning lao jun po zhen
 甘肃会宁警方	gan su hui ning jing fang
@@ -119152,10 +119226,15 @@ use_preset_vocabulary: true
 甘肃永登	gan su yong deng
 甘肃法治报	gan su fa zhi bao
 甘肃浆水面	gan su jiang shui mian
+甘肃消防	gan su xiao fang
+甘肃消防总队	gan su xiao fang zong dui
+甘肃消防救援总队	gan su xiao fang jiu yuan zong dui
 甘肃消防部门	gan su xiao fang bu men
 甘肃消防队	gan su xiao fang dui
 甘肃渭源山洪	gan su wei yuan shan hong
 甘肃玉门	gan su yu men
+甘肃白银会宁县	gan su bai yin hui ning xian
+甘肃白银地震	gan su bai yin di zhen
 甘肃白银消防	gan su bai yin xiao fang
 甘肃白银震中	gan su bai yin zhen zhong
 甘肃省	gan su sheng
@@ -119188,6 +119267,7 @@ use_preset_vocabulary: true
 甘肃省纪委监委	gan su sheng ji wei jian wei
 甘肃省考	gan su sheng kao
 甘肃省考成绩	gan su sheng kao cheng ji
+甘肃省财政厅	gan su sheng cai zheng ting
 甘肃省青年文明号	gan su sheng qing nian wen ming hao
 甘肃省高级人民法院	gan su sheng gao ji ren min fa yuan
 甘肃矿区人民法院	gan su kuang qu ren min fa yuan
@@ -119258,6 +119338,7 @@ use_preset_vocabulary: true
 甜汤圆	tian tang yuan
 甜点专家	tian dian zhuan jia
 甜玉米	tian yu mi
+甜玉米公益团	tian yu mi gong yi tuan
 甜玉米种子	tian yu mi zhong zi
 甜王	tian wang
 甜瓜游乐场	tian gua you le chang
@@ -121802,6 +121883,7 @@ use_preset_vocabulary: true
 白银区	bai yin qu
 白银华鑫	bai yin hua xin
 白银又上攻	bai yin you shang gong
+白银地震	bai yin di zhen
 白银城	bai yin cheng
 白银基金	bai yin ji jin
 白银大涨原因	bai yin da zhang yuan yin
@@ -122818,6 +122900,7 @@ use_preset_vocabulary: true
 盘古大模型	pan gu da mo xing
 盘古库里皮肤	pan gu ku li pi fu
 盘后	pan hou
+盘后消费税新政	pan hou xiao fei shui xin zheng
 盘外招	pan wai zhao
 盘头	pan tou
 盘山县教育局	pan shan xian jiao yu ju
@@ -128066,6 +128149,7 @@ use_preset_vocabulary: true
 突破口	tu po kou
 突破后	tu po hou
 突破材料	tu po cai liao
+突破腊子口	tu po la zi kou
 突破重围	tu po chong wei
 突袭	tu xi
 突袭式	tu xi shi
@@ -132307,6 +132391,7 @@ use_preset_vocabulary: true
 综合处	zong he chu
 综合客运枢纽	zong he ke yun shu niu
 综合室	zong he shi
+综合应急救援队	zong he ying ji jiu yuan dui
 综合应用能力	zong he ying yong neng li
 综合征	zong he zheng
 综合极端条件实验装置	zong he ji duan tiao jian shi yan zhuang zhi
@@ -132329,6 +132414,7 @@ use_preset_vocabulary: true
 综治	zong zhi
 综治中心	zong zhi zhong xin
 综艺一年级大学季	zong yi yi nian ji da xue ji
+综艺人吴彤	zong yi ren wu tong
 综艺人池艺恩	zong yi ren chi yi en
 综艺大哥大	zong yi da ge da
 综艺大赏	zong yi da shang
@@ -135636,6 +135722,7 @@ use_preset_vocabulary: true
 考斯特	kao si te
 考核表	kao he biao
 考民法典	kao min fa dian
+考沃德	kao wo de
 考点	kao dian
 考点论	kao dian lun
 考瑞亚	kao rui ya
@@ -138320,6 +138407,7 @@ use_preset_vocabulary: true
 航天城	hang tian cheng
 航天基地	hang tian ji di
 航天工程	hang tian gong cheng
+航天应急响应机制	hang tian ying ji xiang ying ji zhi
 航天建设项目	hang tian jian she xiang mu
 航天强国	hang tian qiang guo
 航天彩虹	hang tian cai hong
@@ -138532,6 +138620,7 @@ use_preset_vocabulary: true
 艺人池艺恩	yi ren chi yi en
 艺人王一博	yi ren wang yi bo
 艺人王俊凯	yi ren wang jun kai
+艺人王菲	yi ren wang fei
 艺人王鸥	yi ren wang ou
 艺人田嘉瑞	yi ren tian jia rui
 艺人白鹿	yi ren bai lu
@@ -139087,6 +139176,7 @@ use_preset_vocabulary: true
 芯片巨头高通	xin pian ju tou gao tong
 芯片引脚复用电路	xin pian yin jiao fu yong dian lu
 芯片战争	xin pian zhan zheng
+芯片抵押融资	xin pian di ya rong zi
 芯片法案	xin pian fa an
 芯片涨价原因	xin pian zhang jia yuan yin
 芯片租借模式	xin pian zu jie mo shi
@@ -142613,6 +142703,7 @@ use_preset_vocabulary: true
 董事长卢放	dong shi zhang lu fang
 董事长吕光泉	dong shi zhang lv guang quan
 董事长孙成思	dong shi zhang sun cheng si
+董事长张静章	dong shi zhang zhang jing zhang
 董事长杨善斌	dong shi zhang yang shan bin
 董事长杨龚轶凡	dong shi zhang yang gong yi fan
 董事长模拟器	dong shi zhang mo ni qi
@@ -146997,6 +147088,7 @@ use_preset_vocabulary: true
 警钟长鸣勿忘国耻	jing zhong chang ming wu wang guo chi
 警铃	jing ling
 警长	jing zhang
+譬如我	pi ru wo
 计专	ji zhuan
 计价	ji jia
 计入	ji ru
@@ -148241,6 +148333,8 @@ use_preset_vocabulary: true
 调度券	diao du quan
 调性	diao xing
 调整日	tiao zheng ri
+调整消费税	tiao zheng xiao fei shui
+调整消费税税目	tiao zheng xiao fei shui shui mu
 调查中	diao cha zhong
 调查兵团	diao cha bing tuan
 调查员	diao cha yuan
@@ -148824,13 +148918,16 @@ use_preset_vocabulary: true
 豆包收费功能	dou bao shou fei gong neng
 豆包教育	dou bao jiao yu
 豆包日活	dou bao ri huo
+豆包智能	dou bao zhi neng
 豆包智能体	dou bao zhi neng ti
+豆包智能助手	dou bao zhi neng zhu shou
 豆包月活	dou bao yue huo
 豆包海外版	dou bao hai wai ban
 豆包灰度测试	dou bao hui du ce shi
 豆包炒股建议	dou bao chao gu jian yi
 豆包电脑版	dou bao dian nao ban
 豆包的心眼子	dou bao de xin yan zi
+豆包系统级智能体	dou bao xi tong ji zhi neng ti
 豆包红包	dou bao hong bao
 豆包股	dou bao gu
 豆包虚拟股	dou bao xu ni gu
@@ -150038,6 +150135,7 @@ use_preset_vocabulary: true
 贾璋炜	jia zhang wei
 贾磊	jia lei
 贾秀军	jia xiu jun
+贾科比吉莱斯皮	jia ke bi ji lai si pi
 贾科莫彼得罗贝利	jia ke mo bi de luo bei li
 贾科蓝软件	jia ke lan ruan jian
 贾米拉	jia mi la
@@ -151708,6 +151806,7 @@ use_preset_vocabulary: true
 超话赛博家园	chao hua sai bo jia yuan
 超话追更日记	chao hua zhui geng ri ji
 超话高分游戏	chao hua gao fen you xi
+超豪华汽车消费税	chao hao hua qi che xiao fei shui
 超越	chao yue
 超越本	chao yue ben
 超越班	chao yue ban
@@ -151786,6 +151885,7 @@ use_preset_vocabulary: true
 越南国家统计局	yue nan guo jia tong ji ju
 越南地区市场部	yue nan di qu shi chang bu
 越南天然橡胶	yue nan tian ran xiang jiao
+越南太阳富国航空	yue nan tai yang fu guo hang kong
 越南女排	yue nan nv pai
 越南女明星	yue nan nv ming xing
 越南女足	yue nan nv zu
@@ -155684,6 +155784,7 @@ use_preset_vocabulary: true
 速度快	su du kuai
 速度攀岩	su du pan yan
 速度滑冰	su du hua bing
+速度滑冰世界杯	su du hua bing shi jie bei
 速度滑冰世界杯北京站	su du hua bing shi jie bei bei jing zhan
 速度线	su du xian
 速度轮滑公开赛	su du lun hua gong kai sai
@@ -157216,6 +157317,8 @@ use_preset_vocabulary: true
 部分欧洲原油	bu fen ou zhou yuan you
 部分欧洲炼油厂	bu fen ou zhou lian you chang
 部分法国企业	bu fen fa guo qi ye
+部分消费税品目	bu fen xiao fei shui pin mu
+部分消费税政策	bu fen xiao fei shui zheng ce
 部分精密轴承产品	bu fen jing mi zhou cheng chan pin
 部分美国银行	bu fen mei guo yin hang
 部分高端弹药	bu fen gao duan dan yao
@@ -158499,6 +158602,7 @@ use_preset_vocabulary: true
 野人小孩	ye ren xiao hai
 野人居然输了	ye ren ju ran shu le
 野人舞台	ye ren wu tai
+野兔嘶叫	ye tu si jiao
 野兽之心	ye shou zhi xin
 野兽先生	ye shou xian sheng
 野兽先生真人版	ye shou xian sheng zhen ren ban
@@ -158664,6 +158768,7 @@ use_preset_vocabulary: true
 金中	jin zhong
 金丰超市	jin feng chao shi
 金丹	jin dan
+金丹科技	jin dan ke ji
 金主爱	jin zhu ai
 金主训	jin zhu xun
 金主训来财舞	jin zhu xun lai cai wu
@@ -162168,6 +162273,7 @@ use_preset_vocabulary: true
 门将	men jiang
 门将大卫拉亚	men jiang da wei la ya
 门将布鲁赫曼斯	men jiang bu lu he man si
+门将教练卢卡斯	men jiang jiao lian lu ka si
 门将朝姆巴佩	men jiang chao mu ba pei
 门将洛里	men jiang luo li
 门将罗伯特桑切斯	men jiang luo bo te sang qie si
@@ -166517,7 +166623,9 @@ use_preset_vocabulary: true
 零命	ling ming
 零售业创新试点	ling shou ye chuang xin shi dian
 零售云加盟店	ling shou yun jia meng dian
+零售价计税	ling shou jia ji shui
 零售消费政策	ling shou xiao fei zheng ce
+零售环节消费税	ling shou huan jie xiao fei shui
 零售网银服务	ling shou wang yin fu wu
 零售药店板块	ling shou yao dian ban kuai
 零售量	ling shou liang
@@ -166909,6 +167017,7 @@ use_preset_vocabulary: true
 震中老君坡镇	zhen zhong lao jun po zhen
 震后	zhen hou
 震后台北街头	zhen hou tai bei jie tou
+震后应急生命线	zhen hou ying ji sheng ming xian
 震地	zhen di
 震天	zhen tian
 震川	zhen chuan
@@ -167405,6 +167514,7 @@ use_preset_vocabulary: true
 青岛铁检院	qing dao tie jian yuan
 青岛银河边缘科技	qing dao yin he bian yuan ke ji
 青岛银行	qing dao yin hang
+青岛队	qing dao dui
 青岛青云通	qing dao qing yun tong
 青岛青爱旅游公司	qing dao qing ai lv you gong si
 青岛青美环卫有限公司	qing dao qing mei huan wei you xian gong si
@@ -167581,6 +167691,7 @@ use_preset_vocabulary: true
 青海海西州直辖区	qing hai hai xi zhou zhi xia qu
 青海海西警方	qing hai hai xi jing fang
 青海消防	qing hai xiao fang
+青海消防总队	qing hai xiao fang zong dui
 青海淦鑫矿业	qing hai gan xin kuang ye
 青海湖	qing hai hu
 青海湖电池	qing hai hu dian chi
@@ -169997,6 +170108,7 @@ use_preset_vocabulary: true
 饶毅	rao yi
 饶水英	rao shui ying
 饶绍清	rao shao qing
+饶议科学	rao yi ke xue
 饶雪漫	rao xue man
 饶静	rao jing
 饸络面	he luo mian
