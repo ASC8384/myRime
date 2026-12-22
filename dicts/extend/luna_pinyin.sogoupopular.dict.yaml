@@ -16,7 +16,7 @@
 #
 ---
 name: luna_pinyin.sogoupopular
-version: "2026.12.20"
+version: "2026.12.21"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -2793,6 +2793,7 @@ use_preset_vocabulary: true
 上海交流会	shang hai jiao liu hui
 上海交通	shang hai jiao tong
 上海交通大学医学院	shang hai jiao tong da xue yi xue yuan
+上海交通条例	shang hai jiao tong tiao li
 上海产检补贴政策	shang hai chan jian bu tie zheng ce
 上海人民广场站	shang hai ren min guang chang zhan
 上海人民广播电台	shang hai ren min guang bo dian tai
@@ -2840,8 +2841,10 @@ use_preset_vocabulary: true
 上海农商行股份	shang hai nong shang hang gu fen
 上海冠军赛	shang hai guan jun sai
 上海冰雹	shang hai bing bao
+上海出租汽车行业	shang hai chu zu qi che hang ye
 上海出租行业	shang hai chu zu hang ye
 上海出租车	shang hai chu zu che
+上海出租车新规	shang hai chu zu che xin gui
 上海出租车行业	shang hai chu zu che hang ye
 上海刀坤科技中心	shang hai dao kun ke ji zhong xin
 上海创意面包店	shang hai chuang yi mian bao dian
@@ -2990,11 +2993,13 @@ use_preset_vocabulary: true
 上海崇明区气象台	shang hai chong ming qu qi xiang tai
 上海崇明旅游节	shang hai chong ming lv you jie
 上海崇明线	shang hai chong ming xian
+上海巡游出租车	shang hai xun you chu zu che
 上海巢泰	shang hai chao tai
 上海工程公司	shang hai gong cheng gong si
 上海市	shang hai shi
 上海市上虹中学	shang hai shi shang hong zhong xue
 上海市乒乓球协会	shang hai shi ping pang qiu xie hui
+上海市交通委	shang hai shi jiao tong wei
 上海市交通委员会	shang hai shi jiao tong wei yuan hui
 上海市交通委执法总队	shang hai shi jiao tong wei zhi fa zong dui
 上海市人大	shang hai shi ren da
@@ -3110,6 +3115,7 @@ use_preset_vocabulary: true
 上海新春文旅	shang hai xin chun wen lv
 上海新杨思地块	shang hai xin yang si di kuai
 上海新杨思板块	shang hai xin yang si ban kuai
+上海新版出租条例	shang hai xin ban chu zu tiao li
 上海新版生育保险	shang hai xin ban sheng yu bao xian
 上海新生育政策	shang hai xin sheng yu zheng ce
 上海新研发中心	shang hai xin yan fa zhong xin
@@ -3209,6 +3215,7 @@ use_preset_vocabulary: true
 上海消防救援局	shang hai xiao fang jiu yuan ju
 上海淞沪抗战纪念馆	shang hai song hu kang zhan ji nian guan
 上海淮海旗舰店	shang hai huai hai qi jian dian
+上海清退黑网约车	shang hai qing tui hei wang yue che
 上海温宇瓦力	shang hai wen yu wa li
 上海温宇瓦力科技	shang hai wen yu wa li ke ji
 上海港	shang hai gang
@@ -3312,6 +3319,7 @@ use_preset_vocabulary: true
 上海缙嘉科技有限公司	shang hai jin jia ke ji you xian gong si
 上海网恋诈骗案	shang hai wang lian zha pian an
 上海网球大师赛	shang hai wang qiu da shi sai
+上海网约车新规	shang hai wang yue che xin gui
 上海网络法治活动	shang hai wang luo fa zhi huo dong
 上海罗泾港区	shang hai luo jing gang qu
 上海美琪大院	shang hai mei qi da yuan
@@ -6152,6 +6160,7 @@ use_preset_vocabulary: true
 中伊足球赛	zhong yi zu qiu sai
 中伏	zhong fu
 中位数	zhong wei shu
+中低轨遥感卫星	zhong di gui yao gan wei xing
 中佑教育	zhong you jiao yu
 中使馆	zhong shi guan
 中使馆回应	zhong shi guan hui ying
@@ -7336,6 +7345,7 @@ use_preset_vocabulary: true
 中国散文学会	zhong guo san wen xue hui
 中国敬业集团	zhong guo jing ye ji tuan
 中国数字乡村	zhong guo shu zi xiang cun
+中国数字基础设施	zhong guo shu zi ji chu she shi
 中国数字消费	zhong guo shu zi xiao fei
 中国数字贸易	zhong guo shu zi mao yi
 中国数据产业	zhong guo shu ju chan ye
@@ -9841,6 +9851,7 @@ use_preset_vocabulary: true
 中远海运特运	zhong yuan hai yun te yun
 中远海运集运	zhong yuan hai yun ji yun
 中远资产	zhong yuan zi chan
+中通国际物流	zhong tong guo ji wu liu
 中通快运	zhong tong kuai yun
 中道改革联合	zhong dao gai ge lian he
 中邮绝对收益策略	zhong you jue dui shou yi ce lue
@@ -12442,6 +12453,7 @@ use_preset_vocabulary: true
 二氧化碳管道项目	er yang hua tan guan dao xiang mu
 二氯二氢硅	er lv er qing gui
 二氯二氢硅市场	er lv er qing gui shi chang
+二江寺	er jiang si
 二洲	er zhou
 二洲年庆典	er zhou nian qing dian
 二测	er ce
@@ -13166,6 +13178,7 @@ use_preset_vocabulary: true
 云路股份	yun lu gu fen
 云辇	yun nian
 云辇空悬	yun nian kong xuan
+云边孤桥	yun bian gu qiao
 云边小卖部	yun bian xiao mai bu
 云边有个	yun bian you ge
 云边有个小卖部	yun bian you ge xiao mai bu
@@ -15865,6 +15878,7 @@ use_preset_vocabulary: true
 今天太冷了	jin tian tai leng le
 今天女神节	jin tian nv shen jie
 今天好凉快	jin tian hao liang kuai
+今天好好吃	jin tian hao hao chi
 今天小雪	jin tian xiao xue
 今天就换折叠	jin tian jiu huan zhe die
 今天开始做明星	jin tian kai shi zuo ming xing
@@ -23508,6 +23522,7 @@ use_preset_vocabulary: true
 公平地图决议	gong ping di tu jue yi
 公平开放部门规章	gong ping kai fang bu men gui zhang
 公平竞争审查条例	gong ping jing zheng shen cha tiao li
+公平运存机制	gong ping yun cun ji zhi
 公平鸽	gong ping ge
 公开处刑	gong kai chu xing
 公开审理	gong kai shen li
@@ -24801,6 +24816,7 @@ use_preset_vocabulary: true
 再出发	zai chu fa
 再创世	zai chuang shi
 再创世的凯歌	zai chuang shi de kai ge
+再别康桥	zai bie kang qiao
 再刺激消费	zai ci ji xiao fei
 再升科技	zai sheng ke ji
 再发声	zai fa sheng
@@ -25389,6 +25405,7 @@ use_preset_vocabulary: true
 冬至啦	dong zhi la
 冬至图片	dong zhi tu pian
 冬至圆	dong zhi yuan
+冬至夜	dong zhi ye
 冬至大如年	dong zhi da ru nian
 冬至大过年	dong zhi da guo nian
 冬至好看	dong zhi hao kan
@@ -26058,6 +26075,7 @@ use_preset_vocabulary: true
 凌妙妙开大	ling miao miao kai da
 凌宇沫	ling yu mo
 凌峰	ling feng
+凌帝进行曲	ling di jin xing qu
 凌彩球	ling cai qiu
 凌志软件	ling zhi ruan jian
 凌成兴	ling cheng xing
@@ -26569,6 +26587,7 @@ use_preset_vocabulary: true
 出界了	chu jie le
 出皮肤了	chu pi fu le
 出租机	chu zu ji
+出租汽车车辆规定	chu zu qi che che liang gui ding
 出租车城市模拟	chu zu che cheng shi mo ni
 出站口	chu zhan kou
 出线	chu xian
@@ -35455,6 +35474,7 @@ use_preset_vocabulary: true
 原味鸡	yuan wei ji
 原味鸡蛋	yuan wei ji dan
 原唱就是好听	yuan chang jiu shi hao ting
+原唱歌手安雯	yuan chang ge shou an wen
 原唱王蓝茵	yuan chang wang lan yin
 原国防相努光铁	yuan guo fang xiang nu guang tie
 原图直出	yuan tu zhi chu
@@ -37444,6 +37464,7 @@ use_preset_vocabulary: true
 可以爆料了吗	ke yi bao liao le ma
 可以预约了	ke yi yu yue le
 可信支付	ke xin zhi fu
+可信数据基础设施	ke xin shu ju ji chu she shi
 可信数据空间	ke xin shu ju kong jian
 可偷甘蔗地	ke tou gan zhe di
 可再生能源业务	ke zai sheng neng yuan ye wu
@@ -37761,6 +37782,7 @@ use_preset_vocabulary: true
 台球桌	tai qiu zhuo
 台球王者	tai qiu wang zhe
 台球英锦赛	tai qiu ying jin sai
+台球运动员吴宜泽	tai qiu yun dong yuan wu yi ze
 台球运动员赵心童	tai qiu yun dong yuan zhao xin tong
 台电	tai dian
 台电公司	tai dian gong si
@@ -39034,6 +39056,7 @@ use_preset_vocabulary: true
 同学您好	tong xue nin hao
 同学群	tong xue qun
 同宇新材料	tong yu xin cai liao
+同安	tong an
 同寿	tong shou
 同尺寸晶圆裸片	tong chi cun jing yuan luo pian
 同居段子	tong ju duan zi
@@ -39913,6 +39936,7 @@ use_preset_vocabulary: true
 吴勇豪	wu yong hao
 吴千万	wu qian wan
 吴千语	wu qian yu
+吴半饱	wu ban bao
 吴华清	wu hua qing
 吴博	wu bo
 吴卫云	wu wei yun
@@ -42948,6 +42972,7 @@ use_preset_vocabulary: true
 嘉宾孙柏涵	jia bin sun bai han
 嘉宾开场	jia bin kai chang
 嘉宾张真源	jia bin zhang zhen yuan
+嘉宾林一	jia bin lin yi
 嘉宾王俊凯	jia bin wang jun kai
 嘉宾白鹿	jia bin bai lu
 嘉宾章若楠	jia bin zhang ruo nan
@@ -44701,6 +44726,7 @@ use_preset_vocabulary: true
 国家数据集团有限公司	guo jia shu ju ji tuan you xian gong si
 国家文旅部	guo jia wen lv bu
 国家文物局	guo jia wen wu ju
+国家文物局副局长	guo jia wen wu ju fu ju zhang
 国家新职业体系	guo jia xin zhi ye ti xi
 国家新闻出版署	guo jia xin wen chu ban shu
 国家最高科学技术奖	guo jia zui gao ke xue ji shu jiang
@@ -47342,6 +47368,7 @@ use_preset_vocabulary: true
 境外势力	jing wai shi li
 境外方案	jing wai fang an
 境外机构	jing wai ji gou
+境外直邮	jing wai zhi you
 境外竞争	jing wai jing zheng
 境界刀鸣	jing jie dao ming
 墅大招风	shu da zhao feng
@@ -50691,6 +50718,7 @@ use_preset_vocabulary: true
 天尽头	tian jin tou
 天山	tian shan
 天山南北	tian shan nan bei
+天山发动机	tian shan fa dong ji
 天山明月冰雪城	tian shan ming yue bing xue cheng
 天山翠	tian shan cui
 天山胜利隧道	tian shan sheng li sui dao
@@ -53206,6 +53234,7 @@ use_preset_vocabulary: true
 女子高低杠	nv zi gao di gang
 女子高尔夫	nv zi gao er fu
 女字香	nv zi xiang
+女学员伍佳丽	nv xue yuan wu jia li
 女孩	nv hai
 女孩与海	nv hai yu hai
 女孩卢明霞	nv hai lu ming xia
@@ -53620,6 +53649,7 @@ use_preset_vocabulary: true
 她的光芒	ta de guang mang
 她的小梨涡	ta de xiao li wo
 她的山	ta de shan
+她的引力	ta de yin li
 她的无限可能	ta de wu xian ke neng
 她的日常	ta de ri chang
 她的日记	ta de ri ji
@@ -58655,6 +58685,7 @@ use_preset_vocabulary: true
 宫猫图鉴	gong mao tu jian
 宫琳	gong lin
 宫百万	gong bai wan
+宫百万账号	gong bai wan zhang hao
 宫老师	gong lao shi
 宫脇咲良	gong xie xiao liang
 宫脇咲良樱绽	gong xie xiao liang ying zhan
@@ -65918,6 +65949,8 @@ use_preset_vocabulary: true
 年度考核	nian du kao he
 年度艺人	nian du yi ren
 年度英雄	nian du ying xiong
+年度荣耀演员	nian du rong yao yan yuan
+年度荣耀演员奖	nian du rong yao yan yuan jiang
 年度表现力歌手奖	nian du biao xian li ge shou jiang
 年度表现力演员	nian du biao xian li yan yuan
 年度计划完成	nian du ji hua wan cheng
@@ -69343,6 +69376,7 @@ use_preset_vocabulary: true
 张幸玮	zhang xing wei
 张广宁	zhang guang ning
 张庆宏	zhang qing hong
+张庆波	zhang qing bo
 张庆鹏	zhang qing peng
 张庭全家福	zhang ting quan jia fu
 张康	zhang kang
@@ -71912,6 +71946,7 @@ use_preset_vocabulary: true
 微博文化交流之夜	wei bo wen hua jiao liu zhi ye
 微博旅游之夜	wei bo lv you zhi ye
 微博旅行家	wei bo lv xing jia
+微博星光大赏	wei bo xing guang da shang
 微博欢享派对	wei bo huan xiang pai dui
 微博比我更热	wei bo bi wo geng re
 微博汉服季	wei bo han fu ji
@@ -77306,6 +77341,7 @@ use_preset_vocabulary: true
 执行费	zhi xing fei
 执行长黄仁勋	zhi xing zhang huang ren xun
 执迷不悔	zhi mi bu hui
+执金钗	zhi jin chai
 扩内需战略	kuo nei xu zhan lue
 扩军	kuo jun
 扩列被要钱了	kuo lie bei yao qian le
@@ -80172,6 +80208,7 @@ use_preset_vocabulary: true
 摇钱树	yao qian shu
 摇骰子	yao tou zi
 摊主	tan zhu
+摊位号	tan wei hao
 摊位费	tan wei fei
 摊宣	tan xuan
 摊销	tan xiao
@@ -82481,6 +82518,8 @@ use_preset_vocabulary: true
 新凯来	xin kai lai
 新凯莱	xin kai lai
 新出口订单指数	xin chu kou ding dan zhi shu
+新出租车条例	xin chu zu che tiao li
+新出租车管理条例	xin chu zu che guan li tiao li
 新刀	xin dao
 新刀片	xin dao pian
 新刀皮	xin dao pi
@@ -83455,6 +83494,9 @@ use_preset_vocabulary: true
 新版军训大纲	xin ban jun xun da gang
 新版出口管制	xin ban chu kou guan zhi
 新版出口管制目录	xin ban chu kou guan zhi mu lu
+新版出租条例	xin ban chu zu tiao li
+新版出租汽车条例	xin ban chu zu qi che tiao li
+新版出租车条例	xin ban chu zu che tiao li
 新版列车车次体系	xin ban lie che che ci ti xi
 新版利率规定	xin ban li lv gui ding
 新版剧集聊斋	xin ban ju ji liao zhai
@@ -83925,6 +83967,7 @@ use_preset_vocabulary: true
 新艾利都	xin ai li dou
 新艾利都日落时	xin ai li dou ri luo shi
 新艾滋病防治条例	xin ai zi bing fang zhi tiao li
+新节目今天好好吃	xin jie mu jin tian hao hao chi
 新芯片	xin xin pian
 新芯航途芯片	xin xin hang tu xin pian
 新花	xin hua
@@ -89937,6 +89980,7 @@ use_preset_vocabulary: true
 月满	yue man
 月满中秋	yue man zhong qiu
 月满京华情牵两岸	yue man jing hua qing qian liang an
+月满西楼	yue man xi lou
 月满轩尼诗	yue man xuan ni shi
 月灵	yue ling
 月牙	yue ya
@@ -99042,6 +99086,7 @@ use_preset_vocabulary: true
 歌幂余孽	ge mi yu nie
 歌手	ge shou
 歌手不标原唱	ge shou bu biao yuan chang
+歌手伍佳丽	ge shou wu jia li
 歌手何勇去世	ge shou he yong qu shi
 歌手出场顺序	ge shou chu chang shun xu
 歌手刘宪华	ge shou liu xian hua
@@ -99067,6 +99112,7 @@ use_preset_vocabulary: true
 歌手大点兵	ge shou da dian bing
 歌手好多广告	ge shou hao duo guang gao
 歌手守榜投票	ge shou shou bang tou piao
+歌手安雯老师	ge shou an wen lao shi
 歌手官微回应	ge shou guan wei hui ying
 歌手审美倒退	ge shou shen mei dao tui
 歌手导演	ge shou dao yan
@@ -102689,6 +102735,7 @@ use_preset_vocabulary: true
 汤洪波	tang hong bo
 汤洪波同志	tang hong bo tong zhi
 汤淼	tang miao
+汤潮	tang chao
 汤碗	tang wan
 汤筱疏	tang xiao shu
 汤米	tang mi
@@ -105894,6 +105941,7 @@ use_preset_vocabulary: true
 洛阳暴雨	luo yang bao yu
 洛阳杜康控股有限公司	luo yang du kang kong gu you xian gong si
 洛阳栾川	luo yang luan chuan
+洛阳栾川动物园	luo yang luan chuan dong wu yuan
 洛阳栾川钼业	luo yang luan chuan mu ye
 洛阳栾川钼业集团	luo yang luan chuan mu ye ji tuan
 洛阳比亚迪	luo yang bi ya di
@@ -106733,6 +106781,7 @@ use_preset_vocabulary: true
 浙江瑞浦兰钧	zhe jiang rui pu lan jun
 浙江生态环境集团	zhe jiang sheng tai huan jing ji tuan
 浙江申论	zhe jiang shen lun
+浙江男一队	zhe jiang nan yi dui
 浙江男篮	zhe jiang nan lan
 浙江省	zhe jiang sheng
 浙江省东海	zhe jiang sheng dong hai
@@ -109535,6 +109584,7 @@ use_preset_vocabulary: true
 清远鸡	qing yuan ji
 清远麻竹笋	qing yuan ma zhu sun
 清远麻竹笋产区	qing yuan ma zhu sun chan qu
+清退不合规网约车	qing tui bu he gui wang yue che
 清通鉴	qing tong jian
 清醒的堕落	qing xing de duo luo
 清镇	qing zhen
@@ -110758,6 +110808,7 @@ use_preset_vocabulary: true
 湖管	hu guan
 湖西	hu xi
 湖西铸业	hu xi zhu ye
+湖远行	hu yuan xing
 湖里区	hu li qu
 湖里区法院	hu li qu fa yuan
 湖阳公主	hu yang gong zhu
@@ -111429,6 +111480,7 @@ use_preset_vocabulary: true
 演员李维康	yan yuan li wei kang
 演员杨超越	yan yuan yang chao yue
 演员杨雪	yan yuan yang xue
+演员林一	yan yuan lin yi
 演员林允	yan yuan lin yun
 演员林沐然	yan yuan lin mu ran
 演员池艺恩	yan yuan chi yi en
@@ -112051,6 +112103,8 @@ use_preset_vocabulary: true
 澳门司法警察局	ao men si fa jing cha ju
 澳门司警	ao men si jing
 澳门回归	ao men hui gui
+澳门回归祖国	ao men hui gui zu guo
+澳门回归酒会	ao men hui gui jiu hui
 澳门场	ao men chang
 澳门场演唱会	ao men chang yan chang hui
 澳门基金会	ao men ji jin hui
@@ -113764,6 +113818,7 @@ use_preset_vocabulary: true
 燃晚	ran wan
 燃比娃	ran bi wa
 燃气热水器	ran qi re shui qi
+燃气爆炸	ran qi bao zha
 燃气表跑得快	ran qi biao pao de kuai
 燃气轮机	ran qi lun ji
 燃油费	ran you fei
@@ -119527,6 +119582,7 @@ use_preset_vocabulary: true
 甘达星人	gan da xing ren
 甘道夫	gan dao fu
 甘雨琪	gan yu qi
+甘露	gan lu
 甘露寺	gan lu si
 甘露寺美甲	gan lu si mei jia
 甘露药业	gan lu yao ye
@@ -121046,6 +121102,7 @@ use_preset_vocabulary: true
 男方家	nan fang jia
 男明星	nan ming xing
 男明星流量大	nan ming xing liu liang da
+男明星王鹤棣	nan ming xing wang he di
 男明星红毯	nan ming xing hong tan
 男星	nan xing
 男星刘奕君	nan xing liu yi jun
@@ -123877,6 +123934,7 @@ use_preset_vocabulary: true
 真人版豆包	zhen ren ban dou bao
 真人神经元	zhen ren shen jing yuan
 真人秀	zhen ren xiu
+真人秀今天好好吃	zhen ren xiu jin tian hao hao chi
 真人秀我是名人	zhen ren xiu wo shi ming ren
 真传	zhen chuan
 真伤	zhen shang
@@ -125021,6 +125079,7 @@ use_preset_vocabulary: true
 硕士学位	shuo shi xue wei
 硕士毕业生邬艳泸	shuo shi bi ye sheng wu yan lu
 硕士研究生	shuo shi yan jiu sheng
+硕士章莹颖	shuo shi zhang ying ying
 硕果累累	shuo guo lei lei
 硕橙科技	shuo cheng ke ji
 硕贝德	shuo bei de
@@ -128526,6 +128585,7 @@ use_preset_vocabulary: true
 立春快乐	li chun kuai le
 立春文案	li chun wen an
 立春时间	li chun shi jian
+立春除夕春节三连	li chun chu xi chun jie san lian
 立柱	li zhu
 立标	li biao
 立案	li an
@@ -128763,6 +128823,7 @@ use_preset_vocabulary: true
 童心	tong xin
 童心未泯	tong xin wei min
 童星	tong xing
+童星吴磊	tong xing wu lei
 童星徐杰	tong xing xu jie
 童星马皓轩	tong xing ma hao xuan
 童晓明	tong xiao ming
@@ -130589,6 +130650,7 @@ use_preset_vocabulary: true
 紫羽毛	zi yu mao
 紫色	zi se
 紫色围巾	zi se wei jin
+紫色大丽花	zi se da li hua
 紫色心情	zi se xin qing
 紫色的程潇	zi se de cheng xiao
 紫色系	zi se xi
@@ -131124,6 +131186,7 @@ use_preset_vocabulary: true
 红鸟资本	hong niao zi ben
 红鹰飞行表演队	hong ying fei xing biao yan dui
 红黄牌	hong huang pai
+红黑树	hong hei shu
 红黑玫瑰礼服	hong hei mei gui li fu
 红黑配	hong hei pei
 纣王变海王	zhou wang bian hai wang
@@ -131469,6 +131532,7 @@ use_preset_vocabulary: true
 纵目迁山	zong mu qian shan
 纵身跳下去	zong shen tiao xia qu
 纵隔气肿	zong ge qi zhong
+纵马踏歌行	zong ma ta ge xing
 纶巾	guan jin
 纷争	fen zheng
 纷争节点	fen zheng jie dian
@@ -135157,6 +135221,7 @@ use_preset_vocabulary: true
 羲和号	xi he hao
 羲承	xi cheng
 羲禾科技	xi he ke ji
+羽化	yu hua
 羽协教练组	yu xie jiao lian zu
 羽哥	yu ge
 羽嘉动力	yu jia dong li
@@ -135971,6 +136036,7 @@ use_preset_vocabulary: true
 考场外	kao chang wai
 考完喽	kao wan lou
 考完政治	kao wan zheng zhi
+考完研了	kao wan yan le
 考完语文了	kao wan yu wen le
 考察队员	kao cha dui yuan
 考录专题网页	kao lu zhuan ti wang ye
@@ -137362,6 +137428,7 @@ use_preset_vocabulary: true
 胡军包场	hu jun bao chang
 胡军演技	hu jun yan ji
 胡军演洪七公	hu jun yan hong qi gong
+胡冰	hu bing
 胡冰卿粉发	hu bing qing fen fa
 胡凤桔	hu feng ju
 胡凯	hu kai
@@ -137962,6 +138029,8 @@ use_preset_vocabulary: true
 腾讯新闻体育	teng xun xin wen ti yu
 腾讯星光大典	teng xun xing guang da dian
 腾讯星光大赏	teng xun xing guang da shang
+腾讯星光大赏活动	teng xun xing guang da shang huo dong
+腾讯星光盛典	teng xun xing guang sheng dian
 腾讯暑假排播	teng xun shu jia pai bo
 腾讯更新片单	teng xun geng xin pian dan
 腾讯概念股	teng xun gai nian gu
@@ -138730,6 +138799,7 @@ use_preset_vocabulary: true
 航母弹射速度	hang mu tan she su du
 航母罗斯福号	hang mu luo si fu hao
 航母被击中	hang mu bei ji zhong
+航母辽宁舰	hang mu liao ning jian
 航油	hang you
 航海家年终小聚	hang hai jia nian zhong xiao ju
 航海王	hang hai wang
@@ -138892,6 +138962,7 @@ use_preset_vocabulary: true
 艺人景甜	yi ren jing tian
 艺人朴彩英	yi ren pu cai ying
 艺人杂志分红	yi ren za zhi fen hong
+艺人李宛妲	yi ren li wan da
 艺人李登科	yi ren li deng ke
 艺人林沐然	yi ren lin mu ran
 艺人梅艳芳	yi ren mei yan fang
@@ -138910,7 +138981,9 @@ use_preset_vocabulary: true
 艺人许晴	yi ren xu qing
 艺人许绍雄	yi ren xu shao xiong
 艺人谢霆锋	yi ren xie ting feng
+艺人费宇涛	yi ren fei yu tao
 艺人赵早儿	yi ren zhao zao er
+艺人邓恩熙	yi ren deng en xi
 艺人郑钦文	yi ren zheng qin wen
 艺人采访	yi ren cai fang
 艺人陈丽君	yi ren chen li jun
@@ -140822,6 +140895,7 @@ use_preset_vocabulary: true
 英超独立法庭	ying chao du li fa ting
 英超独立调查小组	ying chao du li diao cha xiao zu
 英超独立调查组	ying chao du li diao cha zu
+英超球队赫尔城	ying chao qiu dui he er cheng
 英超第二轮	ying chao di er lun
 英超第五轮	ying chao di wu lun
 英超纪律小组	ying chao ji lv xiao zu
@@ -145470,6 +145544,8 @@ use_preset_vocabulary: true
 表演现场	biao yan xian chang
 表演球	biao yan qiu
 表演球擦网	biao yan qiu ca wang
+表演者周深	biao yan zhe zhou shen
+表演艺术家安雯	biao yan yi shu jia an wen
 表演艺术家李维康	biao yan yi shu jia li wei kang
 表演赛	biao yan sai
 表现差	biao xian cha
@@ -150501,6 +150577,7 @@ use_preset_vocabulary: true
 资江	zi jiang
 资治通鉴	zi zhi tong jian
 资深传媒人陈观泰	zi shen chuan mei ren chen guan tai
+资深参议员索托	zi shen can yi yuan suo tuo
 资深港星刘兆铭	zi shen gang xing liu zhao ming
 资深演员刘兆铭	zi shen yan yuan liu zhao ming
 资深男星刘兆铭	zi shen nan xing liu zhao ming
@@ -150957,6 +151034,7 @@ use_preset_vocabulary: true
 赤坂明	chi ban ming
 赤坎	chi kan
 赤坎区	chi kan qu
+赤坎区法院	chi kan qu fa yuan
 赤坎老街	chi kan lao jie
 赤坎高中	chi kan gao zhong
 赤塔	chi ta
@@ -159409,6 +159487,7 @@ use_preset_vocabulary: true
 金山办公	jin shan ban gong
 金山区亭林医院	jin shan qu ting lin yi yuan
 金山友好村	jin shan you hao cun
+金山哥	jin shan ge
 金山城市沙滩	jin shan cheng shi sha tan
 金山岭	jin shan ling
 金山岭长城	jin shan ling chang cheng
@@ -164363,6 +164442,7 @@ use_preset_vocabulary: true
 陆军展	lu jun zhan
 陆军工程大学	lu jun gong cheng da xue
 陆军航空兵学院	lu jun hang kong bing xue yuan
+陆判	lu pan
 陆剑青	lu jian qing
 陆勇	lu yong
 陆千	lu qian
@@ -168898,6 +168978,7 @@ use_preset_vocabulary: true
 韩国的盒饭们	han guo de he fan men
 韩国监管部门	han guo jian guan bu men
 韩国盖洛普	han guo gai luo pu
+韩国直邮	han guo zhi you
 韩国短道速滑	han guo duan dao su hua
 韩国短道速滑队	han guo duan dao su hua dui
 韩国研发中心	han guo yan fa zhong xin
@@ -169221,6 +169302,7 @@ use_preset_vocabulary: true
 音乐一响	yin yue yi xiang
 音乐与录音艺术学院	yin yue yu lu yin yi shu xue yuan
 音乐之光	yin yue zhi guang
+音乐人伍佳丽	yin yue ren wu jia li
 音乐人何勇	yin yue ren he yong
 音乐人宋涛	yin yue ren song tao
 音乐人蔡坤奇	yin yue ren cai kun qi
@@ -169975,6 +170057,7 @@ use_preset_vocabulary: true
 风早巽	feng zao xun
 风是风	feng shi feng
 风景园林	feng jing yuan lin
+风景这边独好	feng jing zhe bian du hao
 风景都很好	feng jing dou hen hao
 风晴朗	feng qing lang
 风暴	feng bao
